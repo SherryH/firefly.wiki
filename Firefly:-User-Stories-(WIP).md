@@ -5,7 +5,8 @@ As a user, I want to be able to explore the community, get to know people better
 
 ### MVP1
 
-_[Home/Offer List page] _
+_[Home/Offer List page]_
+
 _[Location Based categorised offer listed ]_
 
 As a user, I want to get inspired by what’s newly added offers in my area every time when I open the app.
