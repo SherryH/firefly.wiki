@@ -5,7 +5,8 @@ Welcome on joining the Firefly Project!
 ## To start off, please
 - Fork the repo
 - pull the code down
-- Run both FE and BE locally
+- Run FE locally
+- Link local FE to the running BE production deploy (ask Szu to fix data if it gets messed up :p )
 - Play around with the app 
 - Notice any issue and discuss with Szu on what to work on next
 
